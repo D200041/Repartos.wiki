@@ -116,7 +116,7 @@ GO
 
 ## Depende De
 
-[Repartos.TipoDocumentos](https://github.com/D200041/Repartos.wiki.git/Repartos.TipoDocumentos)
+[Repartos.TipoDocumentos](https://github.com/D200041/Repartos/wiki/Repartos.TipoDocumentos)
 
-[Repartos.Lugares](https://github.com/D200041/Repartos.wiki.git/Repartos.Lugares)
+[Repartos.Lugares](https://github.com/D200041/Repartos/wiki/Repartos.Lugares)
 

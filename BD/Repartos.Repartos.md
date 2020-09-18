@@ -91,5 +91,5 @@ GO
 
 ## Depende De
 
-[Repartos.Clientes](https://github.com/D200041/Repartos.wiki.git/Repartos.Clientes)
+[Repartos.Clientes](https://github.com/D200041/Repartos/wiki/Repartos.Clientes)
 

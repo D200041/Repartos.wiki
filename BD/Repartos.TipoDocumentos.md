@@ -75,9 +75,9 @@ GO
 
 ## Usada Por
 
-[Repartos.Clientes](https://github.com/D200041/Repartos.wiki.git/Repartos.Clientes)
+[Repartos.Clientes](https://github.com/D200041/Repartos/wiki/Repartos.Clientes)
 
-[Repartos.Repartidores](https://github.com/D200041/Repartos.wiki.git/Repartos.Repartidores)
+[Repartos.Repartidores](https://github.com/D200041/Repartos/wiki/Repartos.Repartidores)
 
 
 ## Depende De
